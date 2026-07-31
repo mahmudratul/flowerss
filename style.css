@@ -18,7 +18,7 @@ body {
   --sec-color: rgb(141, 141, 141);
   --dark-text: black;
 }
-
+/* header section  */
 .navbar {
   padding-left: 140px;
   padding-right: 140px;
@@ -43,6 +43,7 @@ ul li {
   color: var(--sec-color);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* banner section===================  */
 .banner-heading h1 {
   font-size: 3em;
 }
@@ -84,7 +85,367 @@ ul li {
   row-gap: 40px;
   grid-template-columns: repeat(4, 4fr);
 }
+.shop-des {
+  padding-left: 140px;
+  padding-right: 140px;
+  padding-top: 20px;
+  margin-top: 130px;
+  display: flex;
+  gap: 130px;
+  position: relative;
+  /* display: inline-block; */
+}
+.badge-img {
+  position: absolute;
+  width: 200px;
+  height: auto;
+  top: -50px;
+  left: 550px;
+  filter: drop-shadow(0px 4px 10px rgba(0, 0, 0, 0.2));
+}
+.text-des ul li {
+  list-style-type: disc;
+}
+.deal-img {
+  display: grid;
+  grid-template-columns: repeat(1, 2fr);
+  padding-left: 140px;
+  padding-right: 140px;
+}
+.deals-section {
+  padding-left: 140px;
+  padding-right: 140px;
+}
+.deals {
+  text-align: center;
+  padding-left: 140px;
+  padding-right: 140px;
+}
+.title {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 2.8rem;
+  font-weight: 700;
 
+  margin-bottom: 15px;
+}
+.subtitle {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 50px;
+}
+/* Grid Layout google marsi temon bujhi nai*/
+.deals-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr; /* Left column narrower, right column wider */
+  gap: 20px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-column {
+  display: flex;
+}
+
+/* General Card Design */
+.deal-card {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Left side card height, Right side fills entire height */
+.left-column .deal-card {
+  height: 180px;
+}
+
+.right-column .deal-card {
+  height: 100%;
+  height: 400px;
+}
+
+/* Dark Overlay  */
+.deal-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.25); /* Subtle dark overlay */
+  z-index: 1;
+}
+
+/* card Content pos */
+.card-content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  text-align: center;
+}
+
+.card-content h3 {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.right-column .card-content h3 {
+  font-size: 2rem; /* Larger title for the big right card */
+}
+
+/* Underlined sshop now Link */
+.shop-link {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: opacity 0.2s ease;
+}
+
+.right-column .shop-link {
+  font-size: 1.1rem;
+}
+
+.shop-link:hover {
+  opacity: 0.8;
+}
+.card-bloom {
+  background-image: url("/assets/deal-bloom.png");
+}
+
+.card-ana {
+  background-image: url("/assets/deal-ana.png");
+}
+
+.card-zabo {
+  background-image: url("/assets/deal-zabo.png");
+}
+.newsletter-banner {
+  margin-top: 200px;
+  position: relative;
+  width: 100%;
+  height: 350px;
+  background-image: url("/assets/news-letter-bg.png"); /* Replace with your banner background */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Subtle Dark Overlay over the background image */
+.newsletter-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.newsletter-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  padding: 0 20px;
+}
+
+.newsletter-title {
+  font-family: "Georgia", "Times New Roman", serif;
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Inline Subscribe Form */
+.subscribe-form {
+  display: flex;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.email-input {
+  flex: 1;
+  padding: 14px 18px;
+  border: none;
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+  font-size: 0.95rem;
+  outline: none;
+  color: #333;
+}
+
+.email-input::placeholder {
+  color: #888888;
+}
+
+.subscribe-btn {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+  transition: background-color 0.2s ease;
+}
+
+.subscribe-btn:hover {
+  background-color: var(--primary-color);
+}
+
+/* ================= FOOTER SECTION ================= */
+.site-footer {
+  background-color: #ffffff;
+  padding: 50px 20px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+/* Brand Column */
+.brand-col {
+  max-width: 260px;
+}
+
+.footer-logo {
+  height: 45px;
+  width: auto;
+  margin-bottom: 12px;
+}
+
+.brand-desc {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--dark-text);
+}
+
+/* Navigation Link Columns */
+.nav-col {
+  padding-top: 10px;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #777777;
+  font-size: 0.88rem;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #111111;
+}
+
+/* Social Media Icons Column */
+.social-col {
+  padding-top: 10px;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.social-icon:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* color thik korar jonno  */
+.social-icon.linkedin {
+  background-color: #0077b5;
+}
+
+.social-icon.twitter-x {
+  background-color: #000000;
+  font-weight: bold;
+}
+
+.social-icon.facebook {
+  background-color: #1877f2;
+}
+
+.social-icon.youtube {
+  background-color: #ff0000;
+}
+
+/* Responsive View for Mobile */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+  }
+
+  .brand-col {
+    max-width: 100%;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .email-input,
+  .subscribe-btn {
+    border-radius: 4px;
+    width: 100%;
+  }
+}
 @media screen and (max-width: 567px) {
   .navbar {
     /* padding-left: 140px;
@@ -94,5 +455,23 @@ ul li {
     display: flex;
     /* justify-content: space-around; */
     /* align-items: center; */
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .image-wrapper {
+    flex: none;
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .badge-img {
+    right: -10px;
+    top: -20px;
+    width: 100px;
   }
 }
