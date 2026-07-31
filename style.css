@@ -57,8 +57,16 @@ ul li {
   margin-top: 130px;
 }
 .banner-section {
+  /* display: flex; */
+  /* justify-content: space-between; */
+  width: 100%;
+  background-image: url(assets/hero-flower.png);
+  background-repeat: no-repeat;
+  background-position: right center; /* Aligns image to the right side */
+  background-size: contain;
+  min-height: 300px;
   display: flex;
-  justify-content: space-between;
+  align-items: center; /* Vertically centers text */
 }
 .banner-text {
   width: 600px;
@@ -225,22 +233,22 @@ ul li {
   opacity: 0.8;
 }
 .card-bloom {
-  background-image: url("/assets/deal-bloom.png");
+  background-image: url("assets/deal-bloom.png");
 }
 
 .card-ana {
-  background-image: url("/assets/deal-ana.png");
+  background-image: url("assets/deal-ana.png");
 }
 
 .card-zabo {
-  background-image: url("/assets/deal-zabo.png");
+  background-image: url("assets/deal-zabo.png");
 }
 .newsletter-banner {
   margin-top: 200px;
   position: relative;
   width: 100%;
   height: 350px;
-  background-image: url("/assets/news-letter-bg.png"); /* Replace with your banner background */
+  background-image: url("assets/news-letter-bg.png"); /* Replace with your banner background */
   background-size: cover;
   background-position: center;
   display: flex;
